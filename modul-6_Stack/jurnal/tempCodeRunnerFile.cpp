@@ -1,0 +1,2 @@
+
+    printInfo(S1); 
